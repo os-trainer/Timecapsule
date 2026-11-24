@@ -14909,3 +14909,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Changed
 - Add base package descriptor with metadata
 - Update repository keywords and discovery tags
+
+## [2026-11-24]
+### Changed
+- Add development environment setup guidelines
