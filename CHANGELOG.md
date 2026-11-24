@@ -14913,3 +14913,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [2026-11-24]
 ### Changed
 - Add development environment setup guidelines
+- Document preview mode and dry-run visualization
