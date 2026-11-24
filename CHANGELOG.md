@@ -14916,3 +14916,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Document preview mode and dry-run visualization
 - Add project documentation template and license
 - Add task definitions for local development tooling
+- Configure version control ignore rules
