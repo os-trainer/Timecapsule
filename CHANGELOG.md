@@ -14918,3 +14918,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Add task definitions for local development tooling
 - Configure version control ignore rules
 - Create directory structure for utility modules
+
+## [2026-11-25]
+### Changed
+- Add boilerplate code for primary module
