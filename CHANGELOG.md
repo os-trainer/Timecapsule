@@ -14925,3 +14925,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Set up default project structure and entry points
 - Implement flexible filter predicate builder
 - Implement stream-based chunk processor
+
+## [2026-11-26]
+### Changed
+- Add initial sample configuration file
