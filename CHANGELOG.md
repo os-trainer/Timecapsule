@@ -14931,3 +14931,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Add initial sample configuration file
 - Document error handling strategies and exit codes
 - Add security considerations and safe execution notes
+- Document preview mode and dry-run visualization
