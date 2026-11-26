@@ -14929,3 +14929,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [2026-11-26]
 ### Changed
 - Add initial sample configuration file
+- Document error handling strategies and exit codes
