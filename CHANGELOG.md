@@ -14941,3 +14941,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Changed
 - Add default logging and diagnostic placeholders
 - Implement query filter helpers for collection items
+- Configure distribution bundle output settings
