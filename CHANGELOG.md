@@ -14947,3 +14947,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [2026-11-29]
 ### Changed
 - Add default logging and diagnostic placeholders
+- Implement event listener registry for status events
