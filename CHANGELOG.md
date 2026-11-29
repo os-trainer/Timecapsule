@@ -14952,3 +14952,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Document preview mode and dry-run visualization
 - Add test cases for boolean flag normalization
 - Add quick reference cheat sheet for CLI commands
+- Fix formatting anomaly in terminal progress display
