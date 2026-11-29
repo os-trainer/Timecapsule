@@ -14948,3 +14948,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Changed
 - Add default logging and diagnostic placeholders
 - Implement event listener registry for status events
+- Set up command-line entry point script
