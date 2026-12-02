@@ -14960,3 +14960,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Initialize project repository structure
 - Document preview mode and dry-run visualization
 - Add colorized terminal output formatter
+- Add environment variable override support
