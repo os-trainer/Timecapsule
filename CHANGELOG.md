@@ -14966,3 +14966,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Changed
 - Add base package descriptor with metadata
 - Add input validation for user-supplied options
+- Implement file reading helper with encoding support
