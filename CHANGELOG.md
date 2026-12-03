@@ -14961,3 +14961,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Document preview mode and dry-run visualization
 - Add colorized terminal output formatter
 - Add environment variable override support
+
+## [2026-12-03]
+### Changed
+- Add base package descriptor with metadata
