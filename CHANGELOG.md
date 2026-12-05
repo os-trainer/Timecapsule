@@ -14968,3 +14968,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Add input validation for user-supplied options
 - Implement file reading helper with encoding support
 - Add step-by-step tutorial for sample project generation
+
+## [2026-12-05]
+### Changed
+- Set up default project structure and entry points
