@@ -14977,3 +14977,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Changed
 - Add default logging and diagnostic placeholders
 - Add base package descriptor with metadata
+- Update README with example workflow scenarios
