@@ -14979,3 +14979,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Add base package descriptor with metadata
 - Update README with example workflow scenarios
 - Implement stream-based chunk processor
+
+## [2026-12-09]
+### Changed
+- Set up base development environment and tooling
