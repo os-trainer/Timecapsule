@@ -15001,3 +15001,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [2026-12-14]
 ### Changed
 - Add baseline error handling scaffolding
+- Update lockfile with verified dependency tree
