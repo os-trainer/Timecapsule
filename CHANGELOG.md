@@ -15006,3 +15006,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [2026-12-15]
 ### Changed
 - Bootstrap core library skeleton
+- Adjust linting and formatting configuration rules
