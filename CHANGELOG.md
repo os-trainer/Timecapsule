@@ -15008,3 +15008,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Bootstrap core library skeleton
 - Adjust linting and formatting configuration rules
 - Improve markdown formatting and typographic consistency in README
+- Establish initial source exports and entry point
