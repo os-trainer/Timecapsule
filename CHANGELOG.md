@@ -15011,3 +15011,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Establish initial source exports and entry point
 - Add unit tests for collection filter predicates
 - Add safe string truncation helper
+
+## [2026-12-16]
+### Changed
+- Initialize modular directory structure
