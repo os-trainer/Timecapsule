@@ -15016,3 +15016,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Changed
 - Initialize modular directory structure
 - Add command-line argument parser for configuration flags
+
+## [2026-12-18]
+### Changed
+- Add base package descriptor with metadata
