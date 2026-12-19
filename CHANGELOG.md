@@ -15029,3 +15029,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Add initial project scaffolding and configuration
 - Implement pagination helper for collection data
 - Add custom error classes for domain-specific failures
+- Set up command-line entry point script
