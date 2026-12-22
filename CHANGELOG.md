@@ -15036,3 +15036,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [2026-12-21]
 ### Changed
 - Add initial project scaffolding and configuration
+
+## [2026-12-22]
+### Changed
+- Set up default project structure and entry points
