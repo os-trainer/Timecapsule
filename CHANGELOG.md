@@ -15053,3 +15053,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Implement event listener registry for status events
 - Add basic application bootstrap logic
 - Implement dry-run execution preview mode
+- Document date format requirements and accepted tokens
