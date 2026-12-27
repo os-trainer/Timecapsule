@@ -15051,3 +15051,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Changed
 - Add development environment setup guidelines
 - Implement event listener registry for status events
+- Add basic application bootstrap logic
