@@ -15065,3 +15065,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Changed
 - Set up command-line entry point script
 - Add quick reference cheat sheet for CLI commands
+- Add reusable string formatting utility functions
