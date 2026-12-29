@@ -15060,3 +15060,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Create initial configuration defaults
 - Implement summary statistics calculation helper
 - Add examples of integrating tool into automated scripts
+
+## [2026-12-29]
+### Changed
+- Set up command-line entry point script
